@@ -1,0 +1,287 @@
+/* ==========================================================================
+   SCENE 07: SUNSET HORIZON & CONTACT SECTION
+   ========================================================================== */
+
+.ghibli-sunset-contact-world {
+  position: relative;
+  background: linear-gradient(180deg, #302622 0%, #3D221A 30%, #542D1F 65%, #2B1610 100%);
+  color: var(--color-warm-cream);
+  padding: 7rem 0 6rem 0;
+  overflow: hidden;
+}
+
+.sunset-atmosphere-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.sunset-horizon-glow {
+  position: absolute;
+  top: 10%;
+  right: 5%;
+  width: 650px;
+  height: 450px;
+  background: radial-gradient(circle at center, rgba(229, 199, 122, 0.22) 0%, rgba(184, 111, 82, 0.16) 45%, transparent 70%);
+  filter: blur(55px);
+}
+
+.sunset-sunbeam-fan {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, transparent 35%, rgba(246, 230, 184, 0.05) 50%, transparent 65%);
+}
+
+.sunset-scene-header {
+  margin-bottom: 3.5rem;
+  position: relative;
+  z-index: 2;
+}
+
+.sunset-bullet {
+  background-color: var(--color-sunlight) !important;
+}
+
+.sunset-scene-header .scene-tag {
+  color: var(--color-sunlight-soft);
+}
+
+.sunset-title {
+  color: #FFF6E6 !important;
+  font-size: clamp(2.4rem, 4.5vw, 3.4rem);
+  letter-spacing: -0.02em;
+  margin-bottom: 1rem;
+}
+
+.sunset-subtitle {
+  color: #E0D4C8 !important;
+  font-size: 1.15rem;
+  max-width: 680px;
+  line-height: 1.75;
+}
+
+/* Two-Column Sunset Grid */
+.sunset-stage-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 3.5rem;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+/* Left: Sunset Artwork Stage */
+.sunset-artwork-column {
+  position: relative;
+}
+
+.sunset-artwork-card {
+  position: relative;
+  background-color: #FAF6EE;
+  padding: 0.9rem;
+  border-radius: 8px;
+  box-shadow: 0 16px 36px -6px rgba(0, 0, 0, 0.4), 0 6px 16px rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(229, 199, 122, 0.3);
+  transform: rotate(-0.75deg);
+  transition: transform var(--transition-smooth);
+}
+
+.sunset-artwork-card:hover {
+  transform: rotate(0deg) scale(1.01);
+}
+
+.sunset-artwork-img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  display: block;
+}
+
+/* Right: Illustrated Communication Placard */
+.sunset-contact-placard {
+  background: rgba(250, 246, 238, 0.94);
+  color: var(--color-ink);
+  border-radius: 8px;
+  padding: 2.25rem;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.28);
+  border: 1.5px solid var(--color-border-parchment);
+  position: relative;
+}
+
+.placard-top-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1.1rem;
+  border-bottom: 1.5px dashed var(--color-border-parchment);
+  margin-bottom: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.placard-stamp {
+  font-size: 0.75rem;
+  color: var(--color-terracotta);
+  letter-spacing: 0.08em;
+  font-weight: 700;
+}
+
+.sunset-stamp {
+  background-color: rgba(184, 111, 82, 0.12);
+  border-color: var(--color-terracotta);
+  color: var(--color-terracotta);
+}
+
+.placard-narrative {
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: var(--color-ink-muted);
+  margin-bottom: 1.75rem;
+}
+
+/* Three Illustrated Action Links List */
+.sunset-illustrated-links-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1.75rem;
+}
+
+.sunset-paper-link-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.1rem 1.4rem;
+  background-color: #FFFFFF;
+  border: 1.5px solid var(--color-border-subtle);
+  border-radius: 6px;
+  color: var(--color-forest);
+  transition: all var(--transition-smooth);
+  box-shadow: 2px 3px 0px rgba(112, 87, 67, 0.08);
+}
+
+.sunset-paper-link-btn:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-terracotta);
+  box-shadow: 3px 5px 0px rgba(184, 111, 82, 0.18);
+}
+
+.sunset-paper-link-btn.primary-mail-btn {
+  background-color: var(--color-forest);
+  border-color: var(--color-forest);
+  color: var(--color-warm-cream);
+  box-shadow: 3px 4px 0px rgba(25, 55, 44, 0.3);
+}
+
+.sunset-paper-link-btn.primary-mail-btn:hover {
+  background-color: #10261E;
+  border-color: #10261E;
+  box-shadow: 4px 6px 0px rgba(25, 55, 44, 0.45);
+}
+
+.sunset-paper-link-btn.primary-mail-btn .paper-btn-icon {
+  color: var(--color-sunlight);
+}
+
+.sunset-paper-link-btn.primary-mail-btn .paper-btn-sub {
+  color: var(--color-sky);
+}
+
+.sunset-paper-link-btn.primary-mail-btn .paper-btn-label {
+  color: #FFFFFF;
+}
+
+.sunset-paper-link-btn.primary-mail-btn .paper-btn-arrow {
+  color: var(--color-sunlight);
+}
+
+.paper-btn-icon-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 6px;
+  background-color: rgba(184, 111, 82, 0.08);
+  margin-right: 1rem;
+}
+
+.primary-mail-btn .paper-btn-icon-wrap {
+  background-color: rgba(229, 199, 122, 0.15);
+}
+
+.paper-btn-icon {
+  color: var(--color-terracotta);
+}
+
+.paper-btn-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.paper-btn-sub {
+  font-size: 0.7rem;
+  color: var(--color-ink-light);
+  letter-spacing: 0.06em;
+  font-weight: 600;
+}
+
+.paper-btn-label {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-forest);
+}
+
+.paper-btn-arrow {
+  color: var(--color-ink-light);
+  transition: transform var(--transition-smooth);
+}
+
+.sunset-paper-link-btn:hover .paper-btn-arrow {
+  transform: translate(3px, -3px);
+  color: var(--color-terracotta);
+}
+
+.primary-mail-btn:hover .paper-btn-arrow {
+  color: var(--color-sunlight-soft);
+}
+
+/* Placard Footer Memo */
+.placard-footer-memo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding-top: 1rem;
+  border-top: 1px dashed var(--color-border-subtle);
+}
+
+.memo-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #2E7D32;
+  box-shadow: 0 0 6px rgba(46, 125, 50, 0.6);
+}
+
+.memo-status {
+  font-size: 0.72rem;
+  color: var(--color-ink-light);
+  letter-spacing: 0.04em;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .sunset-stage-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}

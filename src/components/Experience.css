@@ -1,0 +1,166 @@
+/* ==========================================================================
+   SCENE 05: BEYOND THE CODE & MENTORSHIP SECTION
+   ========================================================================== */
+
+.ghibli-beyond-code-section {
+  background: linear-gradient(180deg, #F0E8D5 0%, #E9DFC9 45%, #DFD2B8 100%);
+  position: relative;
+  border-bottom: none !important;
+  padding: 7rem 0 6rem;
+}
+
+.beyond-code-showcase-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 3.5rem;
+}
+
+/* Mentoring Lead Artwork Banner */
+.mentoring-artwork-banner {
+  max-width: 1060px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.mentoring-artwork-frame {
+  position: relative;
+  background-color: #FAF6EE;
+  padding: 0.9rem;
+  border-radius: 8px;
+  border: 1.5px solid var(--color-border-parchment);
+  box-shadow: 0 16px 36px -6px rgba(37, 42, 38, 0.12), 0 4px 12px rgba(37, 42, 38, 0.05);
+  transform: rotate(0.3deg);
+  transition: transform var(--transition-smooth);
+}
+
+.mentoring-artwork-frame:hover {
+  transform: rotate(0deg) scale(1.008);
+}
+
+.mentoring-artwork-img {
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+  border-radius: 4px;
+  display: block;
+}
+
+/* Organic Story Ribbon & Roles Grid */
+.beyond-code-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  max-width: 1060px;
+  margin: 0 auto;
+}
+
+/* Individual Beyond Code Parchment Card */
+.beyond-code-card {
+  background: rgba(250, 246, 238, 0.88);
+  border: 1.5px solid var(--color-border-parchment);
+  border-radius: 8px;
+  padding: 1.85rem;
+  box-shadow: 0 6px 20px rgba(37, 42, 38, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  backdrop-filter: blur(4px);
+  transition: all var(--transition-smooth);
+}
+
+.beyond-code-card:hover {
+  transform: translateY(-4px);
+  background: #FAF6EE;
+  border-color: var(--color-terracotta);
+  box-shadow: 0 12px 28px rgba(37, 42, 38, 0.12);
+}
+
+.beyond-card-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border-bottom: 1.5px dashed var(--color-border-subtle);
+  padding-bottom: 0.85rem;
+}
+
+.beyond-icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  background-color: rgba(109, 129, 91, 0.15);
+  border: 1.5px solid var(--color-moss);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-forest);
+  flex-shrink: 0;
+}
+
+.beyond-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.beyond-role-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--color-forest);
+  line-height: 1.25;
+}
+
+.beyond-scope-tag {
+  font-size: 0.72rem;
+  color: var(--color-terracotta);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.beyond-role-desc {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--color-ink-muted);
+}
+
+/* Points list */
+.beyond-points-block {
+  background: rgba(243, 235, 216, 0.65);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: 6px;
+  padding: 0.9rem 1rem;
+  margin-top: auto;
+}
+
+.beyond-points-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.beyond-points-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.45rem;
+  font-size: 0.86rem;
+  color: var(--color-ink);
+  line-height: 1.45;
+}
+
+.bullet-leaf {
+  font-size: 0.76rem;
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+}
+
+@media (max-width: 768px) {
+  .beyond-code-grid {
+    grid-template-columns: 1fr;
+  }
+  .beyond-code-card {
+    padding: 1.5rem 1.25rem;
+  }
+  .mentoring-artwork-img {
+    max-height: 320px;
+  }
+}
