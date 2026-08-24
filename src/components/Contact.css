@@ -285,3 +285,51 @@
     gap: 2.5rem;
   }
 }
+
+@media (max-width: 768px) {
+  .ghibli-sunset-contact-world {
+    padding: 4.5rem 0 3.5rem 0;
+  }
+  .sunset-contact-placard {
+    padding: 1.5rem 1.15rem;
+  }
+  .sunset-title {
+    font-size: clamp(1.85rem, 6.5vw, 2.5rem);
+  }
+  .placard-narrative {
+    font-size: 1.05rem;
+  }
+  .sunset-paper-link-btn {
+    padding: 0.95rem 1.15rem;
+  }
+  .paper-btn-label {
+    font-size: 0.98rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .sunset-paper-link-btn {
+    padding: 0.85rem 0.95rem;
+  }
+  .paper-btn-icon-wrap {
+    width: 32px;
+    height: 32px;
+    margin-right: 0.75rem;
+  }
+  .paper-btn-icon {
+    width: 16px;
+    height: 16px;
+  }
+  .paper-btn-label {
+    font-size: 0.92rem;
+  }
+  .paper-btn-sub {
+    font-size: 0.65rem;
+  }
+  .placard-footer-memo {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35rem;
+  }
+}
+

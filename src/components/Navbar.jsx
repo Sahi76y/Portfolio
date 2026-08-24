@@ -309,37 +309,44 @@ export default function Navbar() {
         </div>
       </div>
 
-      {/* Mobile Parchment Menu Drawer */}
+      {/* Mobile Parchment Menu Drawer Backdrop & Content */}
       {mobileMenuOpen && (
-        <div className="mobile-parchment-drawer">
-          <div className="parchment-header">
-            <span className="handwritten parchment-title">✎ Field Journal Nav</span>
-            <button 
-              onClick={() => setMobileMenuOpen(false)}
-              className="parchment-close"
-              aria-label="Close"
-            >
-              <X size={18} />
-            </button>
+        <>
+          <div 
+            className="mobile-parchment-backdrop" 
+            onClick={() => setMobileMenuOpen(false)} 
+            aria-hidden="true"
+          />
+          <div className="mobile-parchment-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+            <div className="parchment-header">
+              <span className="handwritten parchment-title">✎ Field Journal Nav</span>
+              <button 
+                onClick={() => setMobileMenuOpen(false)}
+                className="parchment-close"
+                aria-label="Close"
+              >
+                <X size={18} />
+              </button>
+            </div>
+            <ul className="mobile-parchment-list">
+              {navItems.map((item) => (
+                <li key={item.id}>
+                  <a
+                    href={item.href}
+                    className={`mobile-parchment-link ${activeSection === item.id ? 'active' : ''}`}
+                    onClick={() => setMobileMenuOpen(false)}
+                  >
+                    <span className="parchment-index mono-text">0{navItems.indexOf(item) + 1}</span>
+                    <span className="parchment-name">{item.label}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <div className="mobile-parchment-footer">
+              <span className="handwritten">"Turning curiosity into working code"</span>
+            </div>
           </div>
-          <ul className="mobile-parchment-list">
-            {navItems.map((item) => (
-              <li key={item.id}>
-                <a
-                  href={item.href}
-                  className={`mobile-parchment-link ${activeSection === item.id ? 'active' : ''}`}
-                  onClick={() => setMobileMenuOpen(false)}
-                >
-                  <span className="parchment-index mono-text">0{navItems.indexOf(item) + 1}</span>
-                  <span className="parchment-name">{item.label}</span>
-                </a>
-              </li>
-            ))}
-          </ul>
-          <div className="mobile-parchment-footer">
-            <span className="handwritten">"Turning curiosity into working code"</span>
-          </div>
-        </div>
+        </>
       )}
     </header>
   );

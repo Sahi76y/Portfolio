@@ -48,8 +48,8 @@
 /* Organic Story Ribbon & Roles Grid */
 .beyond-code-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 1.75rem;
   max-width: 1060px;
   margin: 0 auto;
 }
@@ -154,13 +154,24 @@
 }
 
 @media (max-width: 768px) {
+  .ghibli-beyond-code-section {
+    padding: 4.5rem 0 3.5rem;
+  }
+  .beyond-code-showcase-layout {
+    gap: 2.25rem;
+  }
   .beyond-code-grid {
     grid-template-columns: 1fr;
+    gap: 1.25rem;
   }
   .beyond-code-card {
-    padding: 1.5rem 1.25rem;
+    padding: 1.35rem 1.1rem;
+  }
+  .mentoring-artwork-frame {
+    padding: 0.5rem;
   }
   .mentoring-artwork-img {
-    max-height: 320px;
+    max-height: 260px;
   }
 }
+

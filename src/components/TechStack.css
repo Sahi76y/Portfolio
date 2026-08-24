@@ -188,8 +188,8 @@
 
 .parchment-categories-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 1.75rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 1.5rem;
 }
 
 .skill-group-parchment-box {
@@ -360,6 +360,8 @@
   gap: 0.5rem;
   overflow-x: auto;
   padding-bottom: 0.5rem;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
 }
 
 .category-tab-btn {
@@ -376,6 +378,7 @@
   cursor: pointer;
   transition: all var(--transition-smooth);
   white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .category-tab-btn:hover {
@@ -415,6 +418,8 @@
   align-items: flex-start;
   border-bottom: 1px dashed var(--color-border-subtle);
   padding-bottom: 1rem;
+  flex-wrap: wrap;
+  gap: 0.75rem;
 }
 
 .active-cat-num {
@@ -440,8 +445,8 @@
 /* Tech Grid */
 .overlay-tech-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 140px), 1fr));
+  gap: 0.75rem;
 }
 
 .overlay-tech-card {
@@ -465,7 +470,7 @@
 }
 
 .tech-name {
-  font-size: 0.95rem;
+  font-size: 0.92rem;
   font-weight: 700;
   color: var(--color-forest);
 }
@@ -509,16 +514,46 @@
 @media (max-width: 768px) {
   .workshop-objects-grid {
     grid-template-columns: 1fr;
-    gap: 1.25rem;
+    gap: 1.15rem;
   }
   .workshop-full-stack-parchment {
-    padding: 1.5rem 1.25rem;
+    padding: 1.5rem 1.15rem;
+  }
+  .workshop-overlay-backdrop {
+    padding: 0.75rem;
   }
   .workshop-overlay-parchment {
-    padding: 1.5rem 1.15rem;
+    padding: 1.35rem 1rem;
+    border-radius: 10px;
+  }
+  .overlay-active-panel {
+    padding: 1.25rem 0.9rem;
   }
   .overlay-footer {
     flex-direction: column;
     align-items: stretch;
   }
+  .close-modal-action {
+    width: 100%;
+  }
 }
+
+@media (max-width: 480px) {
+  .workbench-surface-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .view-overlay-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 0.55rem 0.85rem;
+  }
+  .blueprint-modal-trigger {
+    width: 100%;
+    justify-content: center;
+  }
+  .overlay-main-title {
+    font-size: 1.3rem;
+  }
+}
+

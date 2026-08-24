@@ -6,8 +6,8 @@
 
 .archive-notebook-entries-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 1.5rem;
 }
 
 /* Individual Journal Entry Card */
@@ -91,6 +91,8 @@
   border-top: 1.5px dashed var(--color-border-subtle);
   padding-top: 0.75rem;
   margin-top: 0.25rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
 }
 
 .entry-memo {
@@ -121,6 +123,13 @@
 
 @media (max-width: 640px) {
   .archive-journal-entry-card {
-    padding: 1.35rem;
+    padding: 1.25rem 1.1rem;
+  }
+  .entry-project-title {
+    font-size: 1.15rem;
+  }
+  .entry-project-description {
+    font-size: 0.9rem;
   }
 }
+

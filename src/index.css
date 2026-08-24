@@ -61,7 +61,8 @@ body {
 }
 
 /* Ambient Canvas & Environmental Background */
-.ambient-environment-canvas {
+.ambient-environment-canvas,
+.ambient-leaves-container {
   position: fixed;
   top: 0;
   left: 0;
@@ -73,11 +74,13 @@ body {
 }
 
 /* Floating leaves & pollen particles */
-.ambient-leaf {
+.ambient-leaf,
+.floating-leaf {
   position: absolute;
   opacity: 0.6;
   animation: leafFloat 20s linear infinite;
   color: var(--color-moss);
+  pointer-events: none;
 }
 
 @keyframes leafFloat {
@@ -369,11 +372,52 @@ button:focus-visible {
   }
 }
 
+@media (max-width: 992px) {
+  :root {
+    --section-padding: 5.5rem 1.5rem;
+  }
+}
+
 @media (max-width: 768px) {
   :root {
-    --section-padding: 5rem 1.25rem;
+    --section-padding: 4.5rem 1.25rem;
   }
   .container {
     padding: 0 1.25rem;
   }
+  .scene-header {
+    margin-bottom: 2.5rem;
+  }
+  .scene-title {
+    font-size: clamp(1.85rem, 5.5vw, 2.5rem);
+  }
+  .scene-subtitle {
+    font-size: 1.02rem;
+  }
 }
+
+@media (max-width: 480px) {
+  :root {
+    --section-padding: 3.5rem 1rem;
+  }
+  .container {
+    padding: 0 1rem;
+  }
+  .scene-header {
+    margin-bottom: 2rem;
+  }
+  .scene-tag {
+    font-size: 0.95rem;
+  }
+  .scene-title {
+    font-size: clamp(1.65rem, 6.5vw, 2.2rem);
+  }
+  .scene-subtitle {
+    font-size: 0.95rem;
+  }
+  .btn-paper {
+    padding: 0.75rem 1.25rem;
+    font-size: 0.92rem;
+  }
+}
+

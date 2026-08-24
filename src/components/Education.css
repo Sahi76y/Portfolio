@@ -583,24 +583,83 @@
 
 @media (max-width: 640px) {
   .education-journal-parchment {
-    padding: 1.75rem 1.25rem 1.5rem 1.25rem;
+    padding: 1.6rem 1.15rem 1.35rem 1.15rem;
+    gap: 1.25rem;
   }
 
   .edu-institution-card {
-    flex-direction: column;
-    gap: 0.85rem;
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 1rem 1.1rem;
+    gap: 0.9rem;
+  }
+
+  .institution-icon-box {
+    width: 44px;
+    height: 44px;
+  }
+
+  .institution-name {
+    font-size: 1.05rem;
+  }
+
+  .degree-spec-row {
+    font-size: 0.92rem;
   }
 
   .edu-pillars-grid {
     grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+
+  .academic-journey-timeline {
+    padding: 1rem;
   }
 
   .timeline-visual-track {
-    gap: 0.75rem;
+    gap: 0.6rem;
+  }
+
+  .node-marker {
+    width: 30px;
+    height: 30px;
+  }
+
+  .node-year {
+    font-size: 0.95rem;
   }
 
   .node-caption {
     font-size: 0.68rem;
-    max-width: 80px;
+    max-width: 75px;
+  }
+
+  .traveler-label {
+    font-size: 0.85rem;
+    top: 14px;
+  }
+
+  .edu-narrative-text {
+    font-size: 1rem;
   }
 }
+
+@media (max-width: 420px) {
+  .edu-institution-card {
+    flex-direction: column;
+  }
+  .timeline-header-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.4rem;
+  }
+  .node-caption {
+    max-width: 65px;
+    font-size: 0.64rem;
+  }
+  .campus-frame-caption {
+    padding: 0.65rem 0.85rem;
+    font-size: 0.85rem;
+  }
+}
+

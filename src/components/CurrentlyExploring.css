@@ -41,8 +41,8 @@
 /* Floating Drifting Notes Grid */
 .floating-notes-stage {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 1.75rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 1.5rem;
   margin-bottom: 3.5rem;
   position: relative;
   z-index: 2;
@@ -139,8 +139,30 @@
   font-weight: 700;
 }
 
+@media (max-width: 768px) {
+  .ghibli-whats-next-world {
+    padding: 4.5rem 0 3.5rem;
+  }
+  .floating-notes-stage {
+    gap: 1.25rem;
+    margin-bottom: 2.5rem;
+  }
+  .floating-parchment-note {
+    padding: 1.35rem 1.15rem;
+    transform: none !important;
+    animation: none;
+  }
+  .journey-reflection-banner {
+    padding: 1rem 1.25rem;
+  }
+  .reflection-text {
+    font-size: 1rem;
+  }
+}
+
 @media (max-width: 640px) {
   .floating-notes-stage {
     grid-template-columns: 1fr;
   }
 }
+

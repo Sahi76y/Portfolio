@@ -264,11 +264,45 @@
 }
 
 @media (max-width: 768px) {
+  .modal-backdrop {
+    padding: 0.75rem;
+  }
+  .modal-container {
+    max-height: 92vh;
+    border-radius: 6px;
+  }
+  .modal-top-bar {
+    padding: 0.75rem 1rem;
+  }
   .modal-body-content {
-    padding: 1.5rem;
-    gap: 1.5rem;
+    padding: 1.35rem 1rem;
+    gap: 1.35rem;
+  }
+  .modal-title {
+    font-size: clamp(1.4rem, 5.5vw, 1.85rem);
   }
   .modal-sections-grid {
     grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .modal-action-bar {
+    gap: 0.65rem;
+  }
+  .modal-action-bar .btn {
+    flex: 1 1 100%;
+    justify-content: center;
   }
 }
+
+@media (max-width: 480px) {
+  .modal-backdrop {
+    padding: 0.5rem;
+  }
+  .modal-card {
+    padding: 1rem;
+  }
+  .arch-step-box {
+    padding: 0.75rem 0.9rem;
+  }
+}
+

@@ -188,22 +188,56 @@
     gap: 2.5rem;
   }
   .notebook-page-wrapper {
-    padding: 2rem 1.5rem 1.5rem 2.75rem;
+    padding: 2rem 1.75rem 1.75rem 2.75rem;
   }
 }
 
 @media (max-width: 480px) {
   .notebook-page-wrapper {
-    padding: 1.5rem 1rem 1.25rem 2.25rem;
+    padding: 1.5rem 1rem 1.25rem 2rem;
+    border-radius: 10px;
   }
   .notebook-spiral-holes {
-    left: 0.65rem;
+    left: 0.55rem;
+    top: 1.5rem;
+    bottom: 1.5rem;
   }
   .notebook-spiral-holes span {
-    width: 10px;
-    height: 10px;
+    width: 9px;
+    height: 9px;
   }
   .handwritten-paragraph {
-    font-size: 1.05rem;
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+  .handwritten-paragraph.lead {
+    font-size: 1.12rem;
+  }
+  .notebook-passions-section {
+    padding: 0.9rem 1rem;
+  }
+  .passion-item {
+    font-size: 0.88rem;
+    align-items: flex-start;
+  }
+  .memo-quote {
+    font-size: 1.08rem;
   }
 }
+
+@media (max-width: 360px) {
+  .notebook-page-wrapper {
+    padding: 1.25rem 0.75rem 1rem 1.75rem;
+  }
+  .notebook-spiral-holes {
+    left: 0.4rem;
+  }
+  .notebook-spiral-holes span {
+    width: 8px;
+    height: 8px;
+  }
+  .handwritten-paragraph {
+    font-size: 0.95rem;
+  }
+}
+
