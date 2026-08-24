@@ -70,6 +70,15 @@
   animation: leafSway 4s ease-in-out infinite alternate;
 }
 
+.brand-logo-img {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 5px rgba(25, 55, 44, 0.22));
+  animation: leafSway 4s ease-in-out infinite alternate;
+  display: block;
+}
+
 @keyframes leafSway {
   0% { transform: rotate(-8deg); }
   100% { transform: rotate(12deg); }

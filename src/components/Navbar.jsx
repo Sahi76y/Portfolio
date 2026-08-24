@@ -262,8 +262,8 @@ export default function Navbar() {
     <header className={`ghibli-signpost-nav ${scrolled ? 'scrolled-sign' : ''}`}>
       <div className="nav-wood-plaque">
         {/* Left: Handcrafted Name Signboard */}
-        <a href="#hero" className="nav-wood-brand" aria-label="Sk Shahriar Home">
-          <span className="brand-leaf">🍃</span>
+        <a href="#hero" className="nav-wood-brand" aria-label="Saksploit Home">
+          <img src="/image.png" alt="Saksploit" className="brand-logo-img" />
           <span className="brand-sign-title">SK SHAHRIAR</span>
         </a>
 
